@@ -1,0 +1,18 @@
+version: '3.9'
+
+services:
+    server-clean-arch:
+        container_name: server-clean-arch
+        build: .
+        environment:
+            DB_HOST: mongodb://host.docker.internal:27017
+            DB_NAME: c#-server-clean-arch
+            DB_MIN_POOLS: 1
+            DB_MAX_POOLS: 10
+            ALLOWED_HOSTS: "*"
+            CRYPTO_SECRET: 00112233445566778899AABBCCDDEEFF00112233445566778899AABBCCDDEEFF
+            PORT: 5000
+        ports:
+            - 5000:5000
+        extra_hosts:
+            - "host.docker.internal:host-gateway" 

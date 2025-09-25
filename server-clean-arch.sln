@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "server-clean-arch", "server-clean-arch.csproj", "{07F11FED-9BCB-303A-021F-27A44279D748}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{07F11FED-9BCB-303A-021F-27A44279D748}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{07F11FED-9BCB-303A-021F-27A44279D748}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{07F11FED-9BCB-303A-021F-27A44279D748}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{07F11FED-9BCB-303A-021F-27A44279D748}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F75506E0-8A41-4A35-906A-964CA28D511B}
+	EndGlobalSection
+EndGlobal
