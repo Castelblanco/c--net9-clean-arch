@@ -1,0 +1,23 @@
+meta {
+  name: Update
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{HOST}}/v1/products/68c990944a05a3fb79bec52a
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+      "name": "Carne b1",
+      "price": 1.2,
+      "count": 40
+  }
+}
+
+settings {
+  encodeUrl: true
+}

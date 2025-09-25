@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "C# Clean Arch Example",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}

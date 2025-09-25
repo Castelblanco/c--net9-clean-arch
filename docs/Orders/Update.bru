@@ -1,0 +1,15 @@
+meta {
+  name: Update
+  type: http
+  seq: 4
+}
+
+put {
+  url: {{HOST}}/v1/orders/a
+  body: none
+  auth: inherit
+}
+
+settings {
+  encodeUrl: true
+}

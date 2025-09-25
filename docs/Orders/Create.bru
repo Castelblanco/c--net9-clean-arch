@@ -1,0 +1,33 @@
+meta {
+  name: Create
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{HOST}}/v1/orders
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "name": "Orden #1",
+    "products": [
+      {
+        "_id": "68c990944a05a3fb79bec52a",
+        "name": "",
+        "count": 3
+      },
+      {
+        "_id": "68d56509e2298204ee4b1708",
+        "name": "",
+        "count": 5
+      }
+    ]
+  }
+}
+
+settings {
+  encodeUrl: true
+}
